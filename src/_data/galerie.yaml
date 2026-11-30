@@ -1,9 +1,42 @@
-# Les dessins de la galerie (/galerie/), dans l'ordre d'affichage.
-#   src  : le fichier dans src/galerie/dessins/ (ex. sun/hanged.webp)
-#   alt  : la description courte de l'image ; desc : le texte sous l'image agrandie
-#   tags : les filtres où il apparaît (voir galerie_filtres.yaml), « spice » pour le flouter
-#   pages : pour une BD ou une série, la liste des images (à la place de src)
 
+
+
+- type: comic
+  title: Wedding
+  alt: Wedding
+  tags: [canon, idia, sunny, shiva, lasombra]
+  desc: Robe de mariée de Idia (design de la robe par Shiva).
+  pages:
+    - src: sunn/wedding.webp
+      alt: Wedding
+    - src: sunn/robe.webp
+      alt: Robe
+- type: comic
+  title: Runaway bride
+  alt: Runaway bride
+  tags: [noncanon, sunny, shiva, ventrue, louiza]
+  desc: Runaway bride, (design de la robe par Shiva).
+  pages:
+    - src: sunn/runaway_bride.webp
+      alt: Runaway bride
+    - src: sunn/robe2.webp
+      alt: Robe
+- src: sunn/iconcalliope.webp
+  alt: Icon Calliope
+  tags: [canon, official, sunny, toreador, calliope]
+  desc: Icon Calliope.
+- src: sunn/zacksprite.webp
+  alt: Zacharias
+  tags: [sunny, canon, tremere, zacharias]
+  desc: Zacharias sprite WIP.
+- src: sunn/moonlight.webp
+  alt: Moonlight
+  tags: [canon, sunny, tremere, lasombra, idia, eylem]
+  desc: Moonlight.
+- src: sunn/shahar.webp
+  alt: Shahar
+  tags: [canon, sunny, autre, shahar]
+  desc: Shahar.
 - src: commi/kushi.webp
   alt: Forme bestiale de kushi
   tags: [Xylaria, canon, autre, kushi]
