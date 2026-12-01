@@ -1,6 +1,22 @@
-
-
-
+- type: comic
+  title: Tarik official art
+  alt: Tarik art
+  tags: [canon, parmesancheese, tarik, tremere]
+  desc: Robe de mariée de Idia (design de la robe par Shiva).
+  pages:
+    - src: commi/tarik_zoom.webp
+      alt: Tarik commision par parmesancheese
+      desc: Tarik commision par parmesancheese
+    - src: commi/poster.webp
+      alt: Tarik commision par parmesancheese
+      desc: Tarik commision par parmesancheese
+    - src: commi/tarik_concept.webp
+      alt: Tarik commision par parmesancheese
+      desc: Tarik commision par parmesancheese
+- src: sunn/garden_of_vice.webp
+  alt: Coterie des jeunes pousses
+  tags: [canon, sunny, tremere, toreador, lasombra, eleni, kejal, nour]
+  desc: Garden of vices.
 - type: comic
   title: Wedding
   alt: Wedding
@@ -1145,19 +1161,19 @@
   alt: They want me ? I do too.
   tags: [noncanon, sunny, toreador, aylin]
   desc: "They want me ? I do too. "
-- src: radio.webp
+- src: sunny/radio.webp
   alt: Baran art
   tags: [noncanon, sunny, toreador, max]
   desc: "We are so cooked. "
-- src: ingaa.webp
+- src: sunny/ingaa.webp
   alt: Baran art
   tags: [noncanon, sunny, nosferatu, inga]
   desc: "Baby you're a star. "
-- src: baraned.webp
+- src: sunny/baraned.webp
   alt: Baran art
   tags: [canon, sunny, brujah, official, baran]
   desc: "Despite everything, it's still you. "
-- src: RADIOOO.webp
+- src: sunny/RADIOOO.webp
   alt: Radiohost
   tags: [canon, sunny, toreador, max]
   desc: "Radiohost "
@@ -1165,19 +1181,19 @@
   alt: CamMode
   tags: [noncanon, yolnir, primogene, ventrue, arslan]
   desc: "CamMode "
-- src: yiyee.webp
+- src: sunny/yiyee.webp
   alt: Ines
   tags: [official, sunny, canon, toreador, ines]
   desc: "Ines veste en cuir "
-- src: kushi.webp
+- src: sunny/kushi.webp
   alt: MON BO GOSSE KUSHI
   tags: [official, sunny, canon, kushi]
   desc: "Official art de Kushi et son bord :3 "
-- src: THE EMPRESS.webp
+- src: sunny/THE EMPRESS.webp
   alt: The empress is hard to impress DVD
   tags: [spice, sunny, canon, rhea]
   desc: "The empress is hard to impress DVD "
-- src: CAHIN.webp
+- src: sunny/CAHIN.webp
   alt: Chain the beast DVD
   tags: [spice, sunny, canon, aylin]
   desc: "Chain the beast DVD "
@@ -1209,19 +1225,19 @@
     - src: yolnir/gab5.webp
       alt: Page 6 du comic
       desc: Page 6 du comic.
-- src: sasha.webp
+- src: sunny/sasha.webp
   alt: sasha
   tags: [canon, sunny, official, sasha]
   desc: Portrait de Sasha, membre de la clique de Aylin
-- src: weedcat.webp
+- src: sunny/weedcat.webp
   alt: weed
   tags: [noncanon, sunny, nosferatu, inga]
   desc: Weedcat made by Inga
-- src: hehe.webp
+- src: emotes/hehe.webp
   alt: mariko
   tags: [emote, sunny, tremere, mariko]
   desc: Emote Mariko héhé
-- src: kushigone.webp
+- src: sunny/kushigone.webp
   alt: kushi
   tags: [noncanon, sunny, autre, kushi]
   desc: monsieur le prince vous ne pouvez pas aller au festival de la quenouille on a besoin de vous ici... (poof)
@@ -1243,7 +1259,7 @@
     - src: yolnir/baseV4.webp
       alt: Page 4 du comic
       desc: Page 4 du comic.
-- src: affiched.webp
+- src: yolnir/affiched.webp
   alt: affiche
   tags: [canon, yolnir, brujah, kaadir]
   desc: Affiche dans un vieux grenier.
@@ -1251,71 +1267,71 @@
   alt: Zaya
   tags: [sunny, canon, ventrue, zaya]
   desc: The door wide opens.
-- src: sip.webp
+- src: emotes/sip.webp
   alt: Emote Emine thé vert
   tags: [emote, sunny, brujah, emine]
   desc: Emote Emine thé vert.
-- src: card.webp
+- src: emotes/card.webp
   alt: Emote dimitri Card
   tags: [emote, sunny, ventrue, dimitri]
   desc: Emote dimitri carte bleue.
-- src: eyes.webp
+- src: emotes/eyes.webp
   alt: Emote surprised Enri
   tags: [emote, sunny, brujah, enry]
   desc: Emote surprised Enri.
-- src: glasses.webp
+- src: emotes/glasses.webp
   alt: Emote Esen glasses
   tags: [emote, sunny, tremere, esen]
   desc: Emote Esen glasses.
-- src: guns.webp
+- src: emotes/guns.webp
   alt: Emote finger guns Tarik
   tags: [emote, sunny, tremere, tarik]
   desc: Emote finger guns Tarik.
-- src: peek.webp
+- src: emotes/peek.webp
   alt: Emote Inga peek
   tags: [emote, sunny, nosferatu, inga]
   desc: Emote Inga peek.
-- src: smoke.webp
+- src: emotes/smoke.webp
   alt: Emote Kaadir smoke
   tags: [emote, sunny, brujah, kaadir]
   desc: Emote Kaadir smoke.
-- src: +1.webp
+- src: emotes/+1.webp
   alt: Emote Essil approve
   tags: [emote, sunny, brujah, essil]
   desc: Emote Essil approve.
-- src: aha.webp
+- src: emotes/aha.webp
   alt: Emote Nafissa happy
   tags: [emote, sunny, toreador, nafissa]
   desc: Emote Nafissa happy.
-- src: bleeeh.webp
+- src: emotes/bleeeh.webp
   alt: Emote Kaadir bleeh
   tags: [emote, sunny, brujah, kaadir]
   desc: Emote Kaadir bleeh.
-- src: cheer.webp
+- src: emotes/cheer.webp
   alt: Emote Camil cheer
   tags: [emote, sunny, autre, camil]
   desc: Emote Camil cheer.
-- src: coeur.webp
+- src: emotes/coeur.webp
   alt: Emote Nebetta coeur
   tags: [emote, sunny, nosferatu, nebetta]
   desc: Emote Nebetta coeur.
-- src: crown.webp
+- src: emotes/crown.webp
   alt: collage :3
   tags: [emote, sunny, ventrue, arslan]
   desc: Emote Kerem proud.
-- src: kiss.webp
+- src: emotes/kiss.webp
   alt: esen kiss
   tags: [emote, sunny, tremere, esen]
   desc: Emote Esen kiss.
-- src: NO.webp
+- src: emotes/NO.webp
   alt: enri NO
   tags: [emote, sunny, brujah, enry]
   desc: Emote Enri NO.
-- src: sleep.webp
+- src: emotes/sleep.webp
   alt: Maliha dodo
   tags: [emote, toreador, sunny, maliha]
   desc: Emote Maliha dodo.
-- src: nyerk.webp
+- src: emotes/nyerk.webp
   alt: Inga emote nyerk
   tags: [emote, nosferatu, sunny, inga]
   desc: Inga emote nyerk.
@@ -1339,7 +1355,7 @@
   alt: the empress is hard to impress
   tags: [spice, canon, sunny, rhea]
   desc: The empress is hard to impress-, couverture du DVD, réalisé par Aylin.
-- src: back.webp
+- src: sunny/back.webp
   alt: "-The empress is hard to impress-, dos du DVD"
   tags: [spice, sunny, canon, rhea]
   desc: The empress is hard to impress-, dos du DVD.
@@ -1351,55 +1367,55 @@
   alt: the empress is hard to impress - couverture du DVD
   tags: [spice, canon, sunny, aylin]
   desc: Chain the beast-, dos du DVD.
-- src: emine.webp
+- src: sunny/essil-outfit.webp
   alt: essil
   tags: [brujah, official, canon, sunny, essil]
   desc: Outfit test Essil.
-- src: backroom.webp
+- src: sunny/backroom.webp
   alt: ines
   tags: [toreador, noncanon, sunny, ines]
   desc: Neonate dans les backroom.
-- src: gabriel.webp
+- src: emotes/gabriel.webp
   alt: emote gabriel
   tags: [brujah, emote, sunny, gabriel]
   desc: emote de Gabriel confus.
-- src: aylin.webp
+- src: emotes/aylin.webp
   alt: Emote Aylin
   tags: [toreador, emote, sunny, aylin]
   desc: emote Aylin devil.
-- src: BD.webp
+- src: sunny/inga-autoportrait.webp
   alt: ines
   tags: [nosferatu, canon, sunny, inga]
   desc: autoportrait de Inga pour son blog.
-- src: inga.webp
+- src: sunny/inga.webp
   alt: ines
   tags: [nosferatu, canon, official, sunny, inga]
   desc: inga, cyberhacker.
-- src: ines.webp
+- src: emotes/ines.webp
   alt: ines
   tags: [toreador, emote, sunny, ines]
   desc: emote yeay.
-- src: flex.webp
+- src: yolnir/flex.webp
   alt: ines
   tags: [toreador, noncanon, yolnir, ines, camil, autre]
   desc: thirst trap.
-- src: mariage.webp
+- src: yolnir/mariage.webp
   alt: mariage
   tags: [brujah, noncanon, yolnir, primogene, limier]
   desc: ecoute Kadir, épouser une toréadore c'est the master moove.
-- src: devour.webp
+- src: sunny/devour.webp
   alt: Aylin
   tags: [toreador, canon, official, sunny, aylin]
   desc: Poster 'devour me softly' de Aylin.
-- src: duo.webp
+- src: sunny/duo.webp
   alt: duo
   tags: [toreador, canon, sunny]
   desc: Concept art duo toreador.
-- src: BARAN.webp
+- src: sunny/BARAN.webp
   alt: baren
   tags: [brujah, canon, sunny, baran]
   desc: Test icon Baran.
-- src: pomme.webp
+- src: sunny/pomme.webp
   alt: ines
   tags: [toreador, canon, concept, sunny, ines]
   desc: Concept art de Ines.
@@ -1407,11 +1423,11 @@
   alt: nebetta
   tags: [nosferatu, canon, sunny, nebetta]
   desc: Icon de Nebetta, concept art.
-- src: nafissa.webp
+- src: sunny/nafissa.webp
   alt: nafissa
   tags: [toreador, canon, primogene, official, sunny, nafissa]
   desc: Official art Nafissa.
-- src: makeup.webp
+- src: sunny/makeup.webp
   alt: makeup
   tags: [lasombra, brujah, primogene, canon, sunny, enry, idia]
   desc: makeup artist.
@@ -1499,27 +1515,27 @@
   alt: PNJ Lasombra
   tags: [pnj, canon, lasombra, sunny, idia]
   desc: ""
-- src: camilcomm.webp
+- src: commi/camilcomm.webp
   alt: Poster de Camil
   tags: [autre, canon, camil]
   desc: Poster de Camil (commission).
-- src: iconcamil.webp
+- src: commi/iconcamil.webp
   alt: Icon de Camil
   tags: [autre, canon, camil]
   desc: Icon de Camil (commission).
-- src: concept.webp
+- src: commi/concept.webp
   alt: Character design de Camil
   tags: [autre, concept, camil]
   desc: Character design de Camil (commission).
-- src: camil.webp
+- src: sunny/camil.webp
   alt: Outfit de Camil
   tags: [autre, concept, camil]
   desc: Outfit exploration.
-- src: camill.webp
+- src: sunny/camill.webp
   alt: Camil
   tags: [autre, concept, camil]
   desc: Concept art de Camil.
-- src: mariko-marigolds.png
+- src: commi/mariko-marigolds.png
   alt: Mariko
   tags: [tremere, canon, mariko]
   desc: Art de @crownedinmarigolds.
