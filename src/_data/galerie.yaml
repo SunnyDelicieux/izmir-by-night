@@ -1,3 +1,20 @@
+
+- src: sunn/triumph.webp
+  alt: Triumph
+  tags: [canon, autriche, sabbat, baran, enry, pretre]
+  desc: Si triumph est.
+- src: sunn/ductus.webp
+  alt: Ductus
+  tags: [canon, sunny, ductus, sabbat]
+  desc: Ductus.
+- src: autriche/pretre_sabbat.webp
+  alt: Pretre du Sabbat
+  tags: [canon, autriche, sabbat, pretre]
+  desc: Ductus.
+- src: autriche/baran_sabbat.webp
+  alt: Ductus Sabbat
+  tags: [canon, autriche, sabbat, baran, ductus]
+  desc: Ductus.
 - type: comic
   title: Tarik official art
   alt: Tarik art

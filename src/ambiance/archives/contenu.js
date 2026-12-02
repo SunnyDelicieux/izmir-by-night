@@ -170,6 +170,11 @@ const CLASSEURS = [
             nom: "Baba Ishak",
             pdf: "Vengez-nous.pdf",
           },
+            {
+            chemise: "vierge-rose-gauche.webp",
+            nom: "Journal d'Andronis Laskaris",
+            pdf: "baba_ishak.pdf",
+          },
           {
             chemise: "vierge-peche.webp",
             nom: "Nomination du fléau",
