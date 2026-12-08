@@ -1,4 +1,24 @@
 
+- src: sunn/ghouled.webp
+  alt: Ghouled
+  tags: [sunny, canon, ventrue, tremere, brujah, mariko, aaron, dimitri]
+  desc: W.I.P poster des ghoules.
+- src: sunn/idee.webp
+  alt: Idée
+  tags: [sunny, noncanon, brujah, kaadir, toreador, ines, aylin]
+  desc: Elle nous a donné l'idée !.
+- type: comic
+  title: Wedding
+  alt: Selfie
+  tags: [noncanon, brujah, gabriel, anna, essil]
+  desc: Selfie Brujah.
+  pages:
+    - src: yolnir/selfie_brujah.webp
+      alt: Selfie
+      desc: Selfie Brujah.
+    - src: yolnir/original.webp
+      alt: Original
+      desc: Original.
 - src: sunn/ligneeatratinus.webp
   alt: Lignée Atratinus
   tags: [sunny, canon, ventrue, louiza, zaya, atratinus]
