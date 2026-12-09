@@ -64,6 +64,8 @@
         - fiche: chae
           icone: /img/wiki/ventrue/chae.jpg
           role: Limier Ventrue
+        - fiche: jii-woo
+          role: Membre du conseil
         - fiche: louisa
           role: Aristocrate
         - fiche: thouros
@@ -107,7 +109,6 @@
           icone: /img/wiki/autre/kushi.png
           role: Prince d'Izmir
         - fiche: camil
-          icone: /img/wiki/autre/camil.png
           role: Infant du prince
         - fiche: idia
           nom: Idia
@@ -177,6 +178,9 @@
           role: Anarch
     - titre: Sabbat
       cartes:
+        - fiche: marcus
+          nom: "Marcus Forain"
+          role: Le bourreau
         - fiche: pretre
           nom: "Le pretre"
           role: L'infant de Scylla
@@ -212,11 +216,17 @@
           nom: Alkinoos Kerkyra
           role: Régent de Smyrne
           note: Mort finale en 1922
+        - fiche: babaishak
+          nom: Baba Ishak
+          role: Esclavagiste
+          note: Mort finale en 1982
 
     - titre: A quitté la ville
       cartes:
         - fiche: ibrahim
           role: Ancien primogene Ventrue
+        - fiche: hadla
+          role: Ancienne membre du conseil
 
 - titre: Autre
   id: antique

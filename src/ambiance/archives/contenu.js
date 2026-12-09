@@ -170,10 +170,20 @@ const CLASSEURS = [
             nom: "Baba Ishak",
             pdf: "Vengez-nous.pdf",
           },
+            {
+            chemise: "vierge-rose.webp",
+            nom: "Journal d'Andronis Laskaris",
+            pdf: "baba_ishak.pdf",
+          },
           {
             chemise: "vierge-peche.webp",
             nom: "Nomination du fléau",
             pdf: "fléau.pdf",
+          },
+           {
+            chemise: "vierge-bleue.webp",
+            nom: "Si peu de mots",
+            pdf: "si_peu_de_mots.pdf",
           },
         ],
       },
@@ -189,6 +199,11 @@ const CLASSEURS = [
             chemise: "vierge-rose-gauche.webp",
             nom: "Enluminure des sigils",
             images: ["sigils-brujah.webp", "sigils-tremere.webp"],
+          },
+          {
+            chemise: "vierge-peche.webp",
+            nom: "Célébrations Brujah",
+            pdf: "inan.pdf",
           },
         ],
       },
