@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Entretien — Élysium</title>
+<link rel="icon" type="image/png" href="img/wiki/icon/logo-128.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="game">
+  <section id="room" class="scene active">
+    <img id="background" src="img/elysium/elysium.png" alt="Élysium">
+    <div id="characters">
+      <div class="character-slot" data-role="eleni">
+        <img id="sprite-eleni" src="img/lygos/eleni-neutre.png" alt="Eleni">
+      </div>
+      <div class="character-slot" data-role="max">
+        <img id="sprite-max" src="img/lygos/max-neutre.png" alt="Max">
+      </div>
+    </div>
+    <div id="elysium-overlay"><img src="img/elysium/elysium-overlay.png" alt=""></div>
+    <div id="vignette"></div>
+    <div id="fade-black"></div>
+    <div id="dialogue-box">
+      <div id="speaker"></div>
+      <div id="dialogue-text"></div>
+      <div id="continue">▼</div>
+    </div>
+    <button id="music-toggle" type="button" title="Couper / remettre la musique" aria-label="Musique">♪</button>
+    <div id="start-screen">
+      <div class="start-inner">
+        <div class="start-title">ENTRETIEN</div>
+        <div class="start-sub">Élysium</div>
+        <div class="start-enter">entrer</div>
+      </div>
+    </div>
+  </section>
+</main>
+<audio id="intro-music" src="intro-show.m4a" preload="auto"></audio>
+<audio id="bed-music" src="bed.mp3" loop preload="auto"></audio>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,271 @@
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;background:#000;overflow:hidden}
+body{display:flex;align-items:center;justify-content:center}
+
+#game{
+    position:relative;
+    width:min(100vw,1200px);
+    aspect-ratio:16/9;
+    overflow:hidden;
+    background:#000
+}
+
+.scene{
+    position:absolute;
+    inset:0;
+    opacity:0;
+    visibility:hidden;
+    pointer-events:none
+}
+.scene.active{
+    opacity:1;
+    visibility:visible;
+    pointer-events:auto
+}
+
+#background{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover
+}
+
+#characters{
+    position:absolute;
+    inset:0;
+    z-index:10;
+    opacity:0 /* cachés jusqu'à la révélation (début de la présentation) */
+}
+#characters.enter{opacity:1}
+
+/* Pendant l'intro parlée par la narration, la pièce reste dans le noir :
+   fond assombri, overlay éteint, sprites cachés. Seul le texte s'affiche.
+   La classe "intro" est retirée quand Max commence sa présentation. */
+#background,#elysium-overlay{transition:filter .9s ease, opacity .9s ease}
+#room.intro #background{filter:brightness(.14)}
+#room.intro #elysium-overlay{opacity:0}
+
+/* Deux places fixes : Eleni à gauche, Max à droite */
+.character-slot{
+    position:absolute;
+    bottom:0;
+    width:34%;
+    height:86%;
+    display:flex;
+    align-items:flex-end;
+    justify-content:center;
+    z-index:2;
+    transition:transform .35s ease, filter .35s ease, opacity .35s ease
+}
+
+.character-slot img{
+    display:block;
+    width:auto;
+    height:100%;
+    max-width:100%;
+    object-fit:contain;
+    object-position:bottom
+}
+
+/* Sprites assis, jamais retournés. Dimensionnés sur la HAUTEUR : les deux
+   persos ont ainsi exactement la même taille, quel que soit le ratio de leur
+   dessin. Max (tournée à droite) à GAUCHE, Eleni (tournée à gauche) à DROITE :
+   elles se font face, chacune collée à son bord d'écran. */
+.character-slot[data-role="max"],
+.character-slot[data-role="eleni"]{width:58%;height:70%}
+.character-slot[data-role="max"]{left:0;justify-content:flex-start}
+.character-slot[data-role="eleni"]{right:0;justify-content:flex-end}
+
+.character-slot[data-role="max"] img,
+.character-slot[data-role="eleni"] img{
+    height:100%;
+    width:auto;
+    max-width:none
+}
+
+/* On ne met personne en avant : qui parle se lit au nom + au sprite.
+   La classe "active" sert juste à garder le locuteur au-dessus en cas
+   de recouvrement. Aucun glow, aucune mise à l'échelle, aucun dim. */
+.character-slot.active{
+    z-index:5
+}
+
+/* Personnage sorti de scène (Eleni pendant l'outro de Max).
+   On masque l'image (et pas le slot) : le slot porte l'animation d'entrée
+   en "forwards", qui écraserait un opacity posé sur lui. */
+.character-slot.gone{pointer-events:none}
+.character-slot.gone img{opacity:0;transition:opacity .6s ease}
+
+#elysium-overlay{
+    position:absolute;
+    inset:0;
+    z-index:20;
+    pointer-events:none
+}
+
+#elysium-overlay>img{
+    width:100%;
+    height:100%;
+    display:block;
+    object-fit:cover;
+    pointer-events:none
+}
+
+/* Fondu au noir de fin : recouvre toute la scène, dialogue compris */
+#fade-black{
+    position:absolute;
+    inset:0;
+    z-index:90;
+    background:#000;
+    opacity:0;
+    visibility:hidden;
+    pointer-events:none;
+    transition:opacity 2.4s ease,visibility 0s linear 2.4s
+}
+#fade-black.on{
+    opacity:1;
+    visibility:visible;
+    transition:opacity 2.4s ease
+}
+
+/* Vignette : assombrit doucement les bords, pose l'ambiance */
+#vignette{
+    position:absolute;
+    inset:0;
+    z-index:15;
+    pointer-events:none;
+    background:radial-gradient(130% 115% at 50% 42%, rgba(0,0,0,0) 52%, rgba(0,0,0,.55) 100%)
+}
+
+/* Entrée en fondu des personnages, une seule fois, au démarrage */
+#characters.enter .character-slot{
+    animation:slideUp 1s ease forwards
+}
+#characters.enter .character-slot[data-role="max"]{
+    animation-delay:.15s
+}
+@keyframes slideUp{
+    from{opacity:0;transform:translateY(5%)}
+    to{opacity:1;transform:translateY(0)}
+}
+
+/* Écran d'entrée (sert aussi à débloquer l'audio au clic) */
+#start-screen{
+    position:absolute;
+    inset:0;
+    z-index:80;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:radial-gradient(120% 120% at 50% 45%, rgba(20,14,10,.82), rgba(5,4,3,.96));
+    color:#f1e5d0;
+    font-family:Georgia,serif;
+    cursor:pointer;
+    transition:opacity .9s ease;
+    animation:fadeIn 1.1s ease
+}
+#start-screen.hidden{opacity:0;visibility:hidden;pointer-events:none}
+.start-inner{text-align:center;transform:translateY(-4%)}
+.start-title{
+    font-size:40px;
+    font-weight:bold;
+    letter-spacing:9px;
+    color:#f3eadb
+}
+.start-sub{
+    margin-top:8px;
+    font-size:16px;
+    font-style:italic;
+    letter-spacing:3px;
+    color:#d6b36a
+}
+.start-enter{
+    margin-top:46px;
+    font-size:14px;
+    letter-spacing:5px;
+    text-transform:uppercase;
+    color:#cdbf9b;
+    animation:blink 1.8s infinite
+}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+
+#dialogue-box{
+    position:absolute;
+    left:5%;
+    right:5%;
+    bottom:4%;
+    min-height:18%;
+    padding:22px 30px;
+    background:rgba(25,18,13,.94);
+    border:1px solid rgba(205,170,95,.75);
+    color:#f1e5d0;
+    font-family:Georgia,serif;
+    cursor:pointer;
+    z-index:50;
+    opacity:0;
+    visibility:hidden;
+    pointer-events:none;
+    box-shadow:0 0 25px rgba(0,0,0,.45)
+}
+
+#dialogue-box.active{
+    opacity:1;
+    visibility:visible;
+    pointer-events:auto
+}
+
+#speaker{
+    margin-bottom:10px;
+    color:#d6b36a;
+    font-size:18px;
+    font-weight:bold;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    min-height:1em
+}
+
+#dialogue-text{
+    color:#f3eadb;
+    font-size:18px;
+    line-height:1.5
+}
+
+/* Lignes de narration : identiques aux répliques, mais sans le nom */
+#dialogue-box.narration #speaker{
+    display:none
+}
+
+#continue{
+    position:absolute;
+    right:18px;
+    bottom:10px;
+    color:#d6b36a;
+    animation:blink 1s infinite
+}
+#continue.hidden{visibility:hidden}
+
+@keyframes blink{
+    50%{opacity:.2}
+}
+
+@media(max-width:700px){
+    #game{
+        width:100vw;
+        height:100vh;
+        aspect-ratio:auto
+    }
+
+    .character-slot{width:48%;height:74%}
+    .character-slot[data-role="max"]{left:0;right:auto}
+    .character-slot[data-role="eleni"]{right:0;left:auto}
+
+    #dialogue-box{
+        left:3%;
+        right:3%;
+        bottom:3%;
+        padding:15px 20px
+    }
+
+    #speaker,#dialogue-text{font-size:16px}
+}
