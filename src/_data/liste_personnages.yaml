@@ -64,6 +64,8 @@
         - fiche: chae
           icone: /img/wiki/ventrue/chae.jpg
           role: Limier Ventrue
+        - fiche: jii-woo
+          role: Membre du conseil
         - fiche: louisa
           role: Aristocrate
         - fiche: thouros
@@ -224,6 +226,8 @@
       cartes:
         - fiche: ibrahim
           role: Ancien primogene Ventrue
+        - fiche: hadla
+          role: Ancienne membre du conseil
 
 - titre: Autre
   id: antique
