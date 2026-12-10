@@ -220,7 +220,7 @@ const textEl = document.getElementById("dialogue-text");
 const boxEl = document.getElementById("dialogue-box");
 const continueEl = document.getElementById("continue");
 
-const TYPE_SPEED = 30; // ms par caractère (plus bas = plus rapide)
+const TYPE_SPEED = 18; // ms par caractère (plus bas = plus rapide)
 
 let index = 0;
 let typing = false;
