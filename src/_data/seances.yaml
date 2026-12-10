@@ -1,8 +1,10 @@
 # Les prochaines séances (vraies dates de jeu), affichées dans le menu, sous « Jouer ».
 # Juste une date puis ce qui se joue. Range-les dans l'ordre et retire celles qui sont passées.
-- date: 15/11
+- date: 11/12
+  quoi: seance libre
+- date: 03/01
+  quoi: ghoule
+- date: 10/01
   quoi: primogène
-- date: 22/11
-  quoi: limiers
-- date: 06/12
-  quoi: session libre
+- date: 17/01
+  quoi: limier
