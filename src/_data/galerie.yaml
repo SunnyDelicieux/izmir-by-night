@@ -1,4 +1,48 @@
 
+- type: comic
+  title: Interview
+  alt: Max interview
+  tags: [canon, toreador, max]
+  desc: Max interview.
+  pages:
+    - src: sunn/max1.webp
+      alt: Max base pose
+      desc: Max base pose.
+    - src: sunn/max2.webp
+      alt: Max talking
+      desc: Max talking.
+- type: comic
+  title: Interview
+  alt: Eleni interview
+  tags: [canon, tremere, eleni]
+  desc: Eleni interview.
+  pages:
+    - src: sunn/eleni3.webp
+      alt: Eleni base pose
+      desc: Eleni base pose.
+    - src: sunn/eleni1.webp
+      alt: Eleni talking
+      desc: Eleni talking.
+    - src: sunn/eleni2.webp
+      alt: Eleni thinking
+      desc: Eleni thinking.
+
+- src: autriche/etoile.webp
+  alt: Venez comme vous etes
+  tags: [autriche, canon, toreador, tremere, eleni, max]
+  desc: Venez comme vous etes.
+- src: autriche/ventre.webp
+  alt: Ventre de la bete immonde
+  tags: [autriche, canon, sabbat]
+  desc: Ventre de la bete immonde.
+- src: autriche/harpie.webp
+  alt: Meme les harpies doivent apprendre à voler
+  tags: [autriche, canon, nosferatu, tremere, ventrue, sophia, louiza, nebetta]
+  desc: Meme les harpies doivent apprendre à voler.
+- src: autriche/serpent.webp
+  alt: Dans la gueule du serpent
+  tags: [autriche, canon, setite, kushi, alkis]
+  desc: Dans la gueule du serpent.
 - src: sunn/ghouled.webp
   alt: Ghouled
   tags: [sunny, canon, ventrue, tremere, brujah, mariko, aaron, dimitri]
