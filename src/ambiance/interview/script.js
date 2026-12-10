@@ -232,7 +232,7 @@ const TALK_POSES = { max: ["parle", "parle2"], eleni: ["parle"] };
 const IDLE_POSES = { max: ["neutre", "neutre2"], eleni: ["neutre"] };
 
 function spriteSrc(role, state) {
-  return "/img/lygos/" + role + "-" + state + ".png";
+  return "img/lygos/" + role + "-" + state + ".png";
 }
 
 function setSprite(role, state) {
