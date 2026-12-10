@@ -134,7 +134,8 @@ const CONVERSATION = [
   { speaker: "Narrateur", text: "La Toreador se recule avec un sourire malicieux, rapprochant son cahier de sa poitrine." },
   
   { speaker: "Max", text: "Vous faites aussi ce genre de choses pour d'autres Clans ?" },
-  { speaker: "Eleni", text: "Bien sûr, le clan dans son esemble propose ses services à tous le monde. Meme si moi, je suis le plus utiles aux Toreador. En ce moment, on essaie d'y acclimater des plantes de l'Est. Reste la température et l'humidité à régler, mais ça avance." },
+  { speaker: "Eleni", text: "Bien sûr, le clan dans son ensemble propose ses services à toute la ville. " },
+{ speaker: "Eleni", text: "Meme si moi, je suis le plus utiles aux Toreador. En ce moment, on essaie d'y acclimater des plantes de l'Est. Reste la température et l'humidité à régler, mais ça avance." },
   { speaker: "Max", text: "Des services aux Toréadors, du travail avec les Lasombra... Des amis un peu partout. C'est un joli carnet d'adresses, pour une apprentie." },
   { speaker: "Narrateur", text: "Eleni a un très bref temps d'arrêt." },
   { speaker: "Eleni", text: "Eh bien, vous vous y connaissez." },
