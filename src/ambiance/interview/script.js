@@ -1,115 +1,119 @@
-/* ------------------------------------------------------------------
-   Entretien : Max & Eleni (Opération Lygos)
-   Scène de dialogue autonome, sur le modèle de l'ambiance Élysium.
-   Deux persos, trois états de sprite chacun : neutre / parle / pensive.
-   Fichiers attendus dans /img/lygos/ :
-     eleni-neutre.png  eleni-parle.png  eleni-pensive.png
-     max-neutre.png    max-parle.png    max-pensive.png
-
-   Note : une même personne peut tenir la parole sur plusieurs lignes
-   d'affilée. Chaque ligne = un clic. Découper un long propos en
-   plusieurs entrées du même locuteur donne le rythme « posé » voulu.
-
-   CONTRÔLE DU SPRITE
-   Par défaut, celui qui parle est en "parle" et l'autre en "neutre".
-   Pour forcer un état sur une réplique, ajoute "etat" à la ligne :
-     { speaker: "Eleni", text: "...", etat: "pensive" }
-   Valeurs possibles : "neutre", "parle", "pensive". Aucune restriction,
-   tu peux taguer "pensive" (ou autre) où tu veux.
------------------------------------------------------------------- */
-
 const CONVERSATION = [
   { speaker: "Narrateur", text: "Un coin tranquille a été aménagé au rez-de-chaussée de l'Élysium. Quelques fauteuils entourent une table basse." },
   { speaker: "Narrateur", text: "Max est déjà installée, un carnet de cuir posé sur les genoux." },
   { speaker: "Narrateur", text: "Eleni arrive quelques instants plus tard, une brassée de fleurs au creux du bras. Elle confie son bouquet à quelqu'un de l'assistance et rejoint la journaliste." },
   { speaker: "Narrateur", text: "Elle s'assoit en face, et glisse quelques mots à Max avant que celle-ci ne débute." },
-  { speaker: "Max", text: "Mesdames mesdemoiselles messieurs, Goules et Descendants,", etat: "camera" },
-  { speaker: "Max", text: "Amis de la Camarilla et Espions très habiles,", etat: "camera" },
+
+  { speaker: "Max", text: "Mesdames, mesdemoiselles, messieurs, Goules et Descendants,", etat: "camera" },
+  { speaker: "Max", text: "Amis de la Camarilla et espions très habiles,", etat: "camera" },
   { speaker: "Max", text: "Gens de qualité qui nous suivent en chaque instant,", etat: "camera" },
-  { speaker: "Max", text: "Curieux de bon goût,", etat: "camera" },
-  { speaker: "Max", text: "Hôtes charmants et spectateurs lointains ;", etat: "camera" },
+  { speaker: "Max", text: "Curieux de bon goût, hôtes charmants et spectateurs lointains...", etat: "camera" },
   { speaker: "Max", text: "En un mot comme en cent, mon public toujours chéri...", etat: "camera" },
   { speaker: "Max", text: "BONSOIR !", etat: "camera" },
-  { speaker: "Max", text: "Nous nous retrouvons ce soir en compagnie de Eleni Pschalia, Tremere et infante de notre Héraut.", etat: "camera" },
+  { speaker: "Max", text: "Nous nous retrouvons ce soir en compagnie d'Eleni Paschalia, Tremere et infante de notre Héraut.", etat: "camera" },
+  { speaker: "Max", text: "Vous tous qui nous écoutez, vous la connaissez déjà un peu. De nom, de réputation, ou via les bruits de couloirs récents.", etat: "camera" },
+  { speaker: "Max", text: "Mais ce soir, je ne veux pas me contenter des rumeurs et des grandes manœuvres. Je veux vous parler d'elle. De ce qu'elle fait de ses nuits, de qui elle est vraiment, pour que vous appreniez enfin à la connaître.", etat: "camera" },
   { speaker: "Max", text: "Eleni, ravie de vous voir enfin à nos côtés.", etat: "camera" },
+
+  { speaker: "Eleni", text: "Bonsoir Max, je suis ravie de pouvoir enfin etre ici avec vous." },
   { speaker: "Eleni", text: "Je suis désolée pour le retard. J'étais au Jardin, et j'ai perdu la notion du temps." },
-  { speaker: "Max", text: "On m'avait prévenue que vous aimiez vous faire attendre." },
-  { speaker: "Eleni", text: "J'avais quelques plants à rentrer avant la nuit, et j'ai tendance à oublier l'heure quand je m'y mets." },
-  { speaker: "Max", text: "Ou ça vous laisse le temps de décider de ce que vous allez me dire." },
+  { speaker: "Max", text: "On m'avait prévenue que vous aimiez vous faire désirer." },
+  { speaker: "Eleni", text: "J'avais quelques plants à rentrer avant la nuit, rien de bien grave, mais rien qui puisse etre négligé." },
+  { speaker: "Max", text: "Ou alors ça vous laisse le temps de choisir ce que vous allez bien vouloir me dire." },
   { speaker: "Narrateur", text: "Eleni sourit, sans se démonter." },
   { speaker: "Eleni", text: "Vous commencez fort." },
   { speaker: "Narrateur", text: "Max rit légèrement." },
-  { speaker: "Max", text: "C'est mon métier. Vous savez pourquoi je voulais vous voir." },
+  { speaker: "Max", text: "C'est mon métier, je n'y peux rien. Vous savez pourquoi je voulais vous voir." },
   { speaker: "Eleni", text: "Je m'en doute. Mais je vous laisse le plaisir de poser la question." },
-  { speaker: "Max", text: "L'université. J'y passe beaucoup de temps depuis quelques mois. Les étudiants, les professeurs... Votre nom revient. Souvent." },
-  { speaker: "Max", text: "Celui de Gabriel aussi." },
-  { speaker: "Eleni", text: "Je m'en doutais." },
+
+  { speaker: "Max", text: "Je vous avais promis qu'on parlerait de vous. On y vient, promis. Mais votre nom traîne beaucoup à l'université depuis quelques mois. Et celui de Gabriel aussi." },
+  { speaker: "Eleni", text: "C'est correct." },
   { speaker: "Max", text: "Il est convaincu que vous êtes mêlée à son arrestation. Et à force de l'entendre, je me demande pourquoi, lui, en est si sûr." },
-  { speaker: "Eleni", text: "Je comprends pourquoi il peut le penser." },
+  { speaker: "Eleni", text: "A vrai dire, je comprends pourquoi il peut le penser." },
   { speaker: "Eleni", text: "J'étais là, il me connaissait de vue, je fréquentais certaines des personnes impliquées. De son point de vue, ça suffit peut-être à faire un lien." },
   { speaker: "Max", text: "De son point de vue, mais pas du vôtre." },
   { speaker: "Eleni", text: "Non. Je n'ai rien fait contre Gabriel. Je ne lui ai pas tendu de piège, je n'ai pas cherché à le faire arrêter." },
   { speaker: "Eleni", text: "Je n'aurais rien à gagner à ce que les choses se passent de cette manière." },
-  { speaker: "Max", text: "Personne ne vient jamais à une interview pour s'accuser, ça ne me dit pas grand-chose." },
+  { speaker: "Max", text: "Remarquez, personne ne vient jamais sur ce fauteuil pour s'accuser. Vous me pardonnerez d'en espérer un peu plus." },
   { speaker: "Eleni", text: "C'est juste. Mais vous m'avez posé la question, et je vous réponds." },
   { speaker: "Max", text: "Vous le connaissiez, pourtant." },
   { speaker: "Eleni", text: "Pas très bien. Je savais qu'il avait ses propres objectifs, des projets qu'il voulait mener à bien." },
   { speaker: "Eleni", text: "Il était déterminé. Je trouvais ça courageux, même si je lui aurais conseillé de prendre son temps.", etat: "pensive" },
   { speaker: "Max", text: "Vous ne lui en voulez pas de vous avoir accusée ?" },
-  { speaker: "Eleni", text: "Non. Il a perdu beaucoup de choses en peu de temps. Je peux comprendre qu'il cherche quelqu'un à qui poser des questions." },
-  { speaker: "Max", text: "C'est très généreux. Presque trop, pour quelqu'un qu'on traîne dans la boue depuis des mois." },
+  { speaker: "Eleni", text: "Non. Il a tout perdu en si peu de temps. Quand je pense à lui, j'ai surtout de la peine. Je comprends qu'il cherche quelqu'un à qui en vouloir." },
+  { speaker: "Max", text: "C'est assez généreux, après plusieurs mois à entendre votre nom traîner dans cette histoire." },
   { speaker: "Eleni", text: "Lui en vouloir ne me rendrait rien. À sa place, je voudrais aussi savoir ce qui s'est passé." },
+
   { speaker: "Max", text: "Vous n'avez pourtant rien répondu à ses accusations. Voilà plusieurs mois que personne n'a entendu parler de vous." },
   { speaker: "Max", text: "Cela a dû donner un coup à votre réputation." },
   { speaker: "Eleni", text: "Sophia m'a conseillé de ne pas le faire. Une réponse aurait donné encore plus d'importance à cette histoire." },
-  { speaker: "Max", text: "Le silence vous arrange aussi. On ne peut pas vous reprendre sur ce que vous ne dites pas." },
+  { speaker: "Max", text: "Le silence vous arrange aussi, un peu. On ne peut pas vous reprendre sur ce que vous ne dites pas." },
   { speaker: "Eleni", text: "...", etat: "pensive" },
   { speaker: "Eleni", text: "Ce n'est pas faux. Mais Gabriel venait déjà de perdre assez de choses, et je n'avais pas envie d'en rajouter." },
+  { speaker: "Eleni", text: "Ça m'arrangeait, je ne vais pas le nier. Seulement, cette fois, me taire ne faisait de mal à personne." },
   { speaker: "Narrateur", text: "Max fait tourner son carnet entre ses doigts, sans la quitter des yeux." },
   { speaker: "Max", text: "On raconte pourtant que vous avez bougé, juste avant son arrestation. Que vous tentiez de faire quelque chose." },
   { speaker: "Eleni", text: "C'est vrai. Je connaissais des gens des deux côtés, alors j'ai essayé de leur parler." },
-  { speaker: "Eleni", text: "Je suis comme vous, je cherchais à comprendre ce qui se passait, et quels résultats pourraient ressortir de cette affaire." },
-  { speaker: "Max", text: "Donc vous étiez très active, juste avant qu'il tombe." },
+  { speaker: "Max", text: "Qui ça ?" },
+  { speaker: "Eleni", text: "Des étudiants, principalement. La science et l'art, beaucoup de ceux là viennent au jardin." },
+  { speaker: "Max", text: "Vos contacts ne sont pas ceux des Tremere ?" },
+  { speaker: "Eleni", text: "Pas entièrement non ! J'ai souvent besoin de travailler avec eux pour des projets personels également." },
+  { speaker: "Max", text: "Et vous leur avez demandé de surveiller l'affaire ?" },
+  { speaker: "Eleni", text: "J'étais comme vous, je cherchais à comprendre ce qui se passait." },
+  { speaker: "Max", text: "Qu'est-ce que vous avez fait, concrètement ?" },
   { speaker: "Eleni", text: "J'ai surtout fait passer des messages. Demandé à certains de patienter, de ne pas prendre chaque remarque pour une provocation." },
   { speaker: "Eleni", text: "Je voulais éviter que les désaccords entre Brujah et Tremere retombent sur Gabriel ou sur moi. Ça n'a pas suffi." },
   { speaker: "Max", text: "Ou vous étiez au bon endroit, au bon moment. C'est peut-être ça qui le ronge." },
   { speaker: "Eleni", text: "Je ne peux pas l'empêcher de le lire ainsi. Je sais seulement ce que, moi, j'ai essayé de faire." },
+
   { speaker: "Max", text: "Il y avait donc bien des tensions à EGE." },
   { speaker: "Eleni", text: "Oui. La Fondation y a eu des intérêts pendant longtemps. Nous avons réduit notre présence après 2008, mais ça ne veut pas dire que nous ne connaissons plus personne là-bas." },
-  { speaker: "Max", text: "Donc vous gardez un œil, sans jamais être responsables de rien. C'est une position confortable." },
+  { speaker: "Max", text: "Donc vous gardez un œil, sans jamais être responsables de rien." },
   { speaker: "Eleni", text: "C'est surtout la vérité. EGE reste une institution importante, et nous y avons encore des relations, des raisons de suivre ce qui s'y passe." },
-  { speaker: "Max", text: "Parlons un peu d'histoire, alors. La vôtre, dans cette ville. La Fondation n'est pas là depuis si longtemps : 1919, si je ne me trompe pas." },
-  { speaker: "Max", text: "À l'échelle de la Camarilla, c'est presque hier." },
-  { speaker: "Max", text: "Et dès votre arrivée, une première chantry. On me l'a d'abord racontée comme une rumeur, mais à force de recouper, je suis presque certaine qu'elle a bel et bien existé." },
-  { speaker: "Max", text: "Montée juste après votre installation, et perdue du temps du grand incendie." },
-  { speaker: "Eleni", text: "C'est une vieille histoire. Les débuts de la Fondation à İzmir ont été difficiles, et cette première chantry n'a pas duré. Je n'en connais que ce qu'on m'en a raconté ; c'était bien avant moi." },
-  { speaker: "Max", text: "Bien avant vous. Reste à savoir ce qu'il en est aujourd'hui." },
-  { speaker: "Narrateur", text: "Eleni ne répond pas tout de suite." },
-  { speaker: "Eleni", text: "Là, je ne peux rien vous dire.", etat: "pensive" },
-  { speaker: "Max", text: "Vous ne pouvez pas, ou vous ne voulez pas ?" },
-  { speaker: "Eleni", text: "Il y a des choses dont ce n'est pas à moi de parler. Celle-là en fait partie." },
-  { speaker: "Max", text: "Gabriel s'est donc retrouvé au milieu d'intérêts qui le dépassaient. Les vôtres, entre autres." },
-  { speaker: "Eleni", text: "C'est possible. Mais je ne sais pas ce qu'il avait trouvé, ni qui a décidé de l'arrêter." },
-  { speaker: "Max", text: "Vous êtes prudente." },
-  { speaker: "Eleni", text: "J'essaie surtout de ne pas raconter de bêtises." },
-  { speaker: "Narrateur", text: "Max esquisse un sourire, puis referme un instant son carnet." },
-  { speaker: "Max", text: "Et en dehors de l'université ? On vous voit souvent au Jardin, ces derniers temps." },
-  { speaker: "Eleni", text: "C'est là que je passe le plus clair de mon temps, à vrai dire." },
+  { speaker: "Max", text: "À propos de la Fondation, justement. Elle est arrivée à İzmir en 1919, si je ne me trompe pas." },
+  { speaker: "Eleni", text: "C'est exact." },
+  { speaker: "Max", text: "Et plusieurs rumeurs veulent qu'à l'époque, les Tremere y aient monté une chantry. Perdue, depuis, dans le grand incendie." },
+  { speaker: "Eleni", text: "Ça ne m'étonne pas que cette histoire-là vous intéresse, Max." },
+  { speaker: "Max", text: "On la situe sous l'université actuelle. Ça, vous le saviez ?" },
+  { speaker: "Eleni", text: "EGE a un passé compliqué. Le terrain, les bâtiments, tout a changé dix fois. Qu'est-ce qui vous fait croire qu'elle était là ?" },
+  { speaker: "Max", text: "Des bouts de documents, des mentions qui se recoupent. Rien de net. Juste assez pour que l'endroit m'intrigue." },
+  { speaker: "Eleni", text: "Et vous avez trouvé ça dans les archives de l'université ?" },
+  { speaker: "Max", text: "Pas vraiment. Disons que j'ai cherché ailleurs." },
+  { speaker: "Eleni", text: "Je vois. Vous avez vos petites sources." },
+  { speaker: "Max", text: "J'en ai quelques-unes. Et elles me disent que les Serpents aussi rôdent autour d'EGE. Drôle de hasard, non ?" },
+  { speaker: "Eleni", text: "Les Setites ?" },
+  { speaker: "Eleni", text: "Si c'en est un, de hasard, il est joli. Mais je ne connais pas leurs intentions. Vous croyez qu'ils ont trouvé la même chose que vous ?" },
+  { speaker: "Max", text: "Peut-être. Et si quelque chose avait survécu à l'incendie ?" },
+  { speaker: "Eleni", text: "Après tout ce temps, ce serait remarquable, après tout un incendie ne fait pas toujours table rase.", etat: "pensive" },
+  { speaker: "Max", text: "Vous avez l'air de trouver l'idée plutôt séduisante." },
+  { speaker: "Eleni", text: "Je suis Tremere, Max. Vous me parlez de travaux oubliés sous une université. Difficile de prétendre que ça me laisse froide." },
+  { speaker: "Max", text: "Je vais finir par croire que vous voulez venir creuser avec moi." },
+  { speaker: "Eleni", text: "Je n'ai pas dit ça. Mais j'aimerais bien voir ce que vous allez déterrer." },
+  { speaker: "Narrateur", text: "Max la fixe un instant, un demi-sourire aux lèvres, puis tourne la page de son carnet." },
+
+  
+  { speaker: "Max", text: "Et en dehors de l'université ? On vous voit souvent au Jardin, depuis quelques temps." },
+  { speaker: "Eleni", text: "C'est là que je passe le plus clair de mon temps. Et de loin l'endroit que je préfère au monde." },
   { speaker: "Max", text: "Le Jardin a pourtant connu des jours meilleurs." },
-  { speaker: "Eleni", text: "Oh, c'est certain. L'incendie remonte à près de quatre-vingt-dix ans, mais il a laissé des traces." },
-  { speaker: "Eleni", text: "Des arbres abîmés, la terre qui a bougé par endroits. Certaines parcelles portent encore les marques du feu.", etat: "pensive" },
-  { speaker: "Max", text: "Après tout ce temps ?" },
-  { speaker: "Eleni", text: "Le Jardin est très ancien. Les premiers Toréadors qui l'ont aménagé connaissaient remarquablement bien les plantes et les sols, et avaient créé un équilibre qui s'est transmis pendant des siècles." },
-  { speaker: "Eleni", text: "D'autant qu'on y produit du vin et des olives : la composition de la terre influence directement leur goût. On ne peut pas se permettre de tout bouleverser." },
-  { speaker: "Max", text: "Et c'est à vous de remettre tout ça en état." },
-  { speaker: "Eleni", text: "J'y contribue. Je m'occupe des arbres, des plantations, des sols." },
-  { speaker: "Eleni", text: "J'essaie surtout de comprendre ce qui peut être sauvé, et ce qui demande encore du temps. C'est un travail patient.", etat: "pensive" },
+  { speaker: "Eleni", text: "Oh, c'est certain. L'incendie remonte à près de quatre-vingt-dix ans, et il a laissé des traces partout. Des arbres brûlés jusqu'au cœur, des parcelles où la terre ne tient plus.", etat: "pensive" },
+  { speaker: "Max", text: "Et c'est à vous de remettre tout ça en état ?" },
+  { speaker: "Eleni", text: "J'y contribue. Je m'occupe des arbres, des sols, de tout ce qui peut encore être sauvé. C'est un travail lent, mais quand une parcelle reprend vie sous mes mains, j'en oublie tout le reste." },
   { speaker: "Max", text: "Vous avez donc trouvé votre place auprès des Soteristes." },
   { speaker: "Eleni", text: "Ils m'ont fait confiance, et j'en suis très heureuse. J'ai même pu aider à préserver certaines de leurs collections de plantes." },
-  { speaker: "Max", text: "La confiance des Toréadors, l'accès au Jardin... Vous récoltez beaucoup, pour quelqu'un qui ne fait que jardiner." },
-  { speaker: "Eleni", text: "Je passe mes nuits là-bas. Je considère que j'ai donné de moi pour cette confiance." },
+  { speaker: "Max", text: "La confiance des Toréadors, l'accès au Jardin... Vous récoltez beaucoup, pour quelqu'un qui dit ne faire que jardiner." },
+  { speaker: "Eleni", text: "Je passe mes nuits là-bas. J'estime avoir donné de moi en échange de cette confiance." },
+  { speaker: "Max", text: "Qu'est-ce qui vous plaît tant dans cet endroit ?" },
+  { speaker: "Eleni", text: "Qu'on n'en ait jamais fini. Il y a toujours quelque chose à comprendre, à réparer, à faire pousser. Et ce qu'on plante ce soir sera peut-être encore là dans cinquante ans." },
+  { speaker: "Max", text: "C'est un travail noble, et je dois avouer avoir entendu quelques-de mes collègues parler de vous." },
+  { speaker: "Eleni", text: "Est-ce eux de eux que vous tirez autant de rumeur sur moi ?" },
+  { speaker: "Narrateur", text: "Max rends un sourire complice a Eleni, tapotant son crayon sur son cahier." },
+  { speaker: "Max", text: "Tous le monde peut avoir une conscience de clan." },
+
   { speaker: "Max", text: "Et votre magie, dans tout ça ?" },
-  { speaker: "Eleni", text: "Elle aide, mais elle ne remplace pas le travail. Je ne peux pas faire repousser un arbre centenaire ni retrouver la composition d'un sol en quelques minutes." },
+  { speaker: "Narrateur", text: "Eleni à un petit rire surpris, et replace une mèche derrière son oreille." },
+  { speaker: "Eleni", text: "Elle aide, mais elle ne remplace pas le travail. On ne fait pas repousser un arbre centenaire d'un geste, je pourrais tout reconstruire mais ce ne serait pas la même chose." },
+  { speaker: "Eleni", text: "Néanmoins, si je ne l'utilise pas pour reconstruire, je vous assure que le jardin est en train d'innover." },
+  { speaker: "Eleni", text: "L'on fait beaucoup de choses avec la voie Verte." },
   { speaker: "Max", text: "Je vais vous avouer quelque chose : je n'en ai jamais vu. On en parle sans arrêt, on me raconte des histoires, mais de mes propres yeux, jamais rien." },
   { speaker: "Narrateur", text: "Eleni l'observe un instant. Quelque chose, dans la façon dont Max le dit, semble la toucher." },
   { speaker: "Eleni", text: "Vous n'avez jamais vu de thaumaturgie ?" },
@@ -124,57 +128,69 @@ const CONVERSATION = [
   { speaker: "Max", text: "Cela dit, c'est tombé pile au moment où je commençais à poser les mauvaises questions." },
   { speaker: "Narrateur", text: "Eleni rit doucement." },
   { speaker: "Eleni", text: "Vous voyez des plans partout. Cette fois-ci, il n'y en avait pas." },
-  { speaker: "Max", text: "Une simple déformation professionnelle. Vous faites aussi ce genre de choses pour d'autres Clans ?" },
-  { speaker: "Eleni", text: "Bien sûr. Je travaille avec Kejal sur un projet au palais d'hiver : nous essayons d'y réunir les bonnes conditions pour des plantes de l'Est. Il reste la température et l'humidité à régler, mais ça avance." },
-  { speaker: "Max", text: "Des services aux Toréadors, du travail avec les Lasombra... Des amis un peu partout. C'est un très joli réseau, pour une apprentie." },
+  { speaker: "Max", text: "Une simple déformation professionnelle." },
+  { speaker: "Max", text: "Néanmoins, je pense commencer à vous comprendre." },
+  { speaker: "Narrateur", text: "Eleni hausse un sourcil, et se penche vers Max, comme pour lire son cahier." },
+  { speaker: "Narrateur", text: "La Toreador se recule avec un sourire malicieux, rapprochant son cahier de sa poitrine." },
+  
+  { speaker: "Max", text: "Vous faites aussi ce genre de choses pour d'autres Clans ?" },
+  { speaker: "Eleni", text: "Bien sûr, le clan dans son esemble propose ses services à tous le monde. Meme si moi, je suis le plus utiles aux Toreador. En ce moment, on essaie d'y acclimater des plantes de l'Est. Reste la température et l'humidité à régler, mais ça avance." },
+  { speaker: "Max", text: "Des services aux Toréadors, du travail avec les Lasombra... Des amis un peu partout. C'est un joli carnet d'adresses, pour une apprentie." },
   { speaker: "Narrateur", text: "Eleni a un très bref temps d'arrêt." },
-  { speaker: "Eleni", text: "Et bien, vous vous y connaissez." },
-  { speaker: "Max", text: "Je me renseigne, ici et ailleurs, c'est à peu près tout ce que je sais faire. Ailleurs, les apprentis des Fondations sont moins visibles, ça se remarque." },
-  { speaker: "Eleni", text: "J'ai eu la chance de rencontrer beaucoup de gens. Maliha passe souvent me voir au Jardin, et Nour aussi, de temps en temps." },
-  { speaker: "Eleni", text: "Elle aime surtout avoir un endroit où rester tranquille, sans qu'on lui pose trop de questions. C'est une amie. Si elle veut être seule, je la laisse ; je lui garde une place quand elle passe, c'est tout." },
+  { speaker: "Eleni", text: "Eh bien, vous vous y connaissez." },
+  { speaker: "Max", text: "Je me renseigne, ici et ailleurs, c'est à peu près tout ce que je sais faire. Et ailleurs, justement, les apprentis des Fondations se font beaucoup plus discrets. Ça se remarque." },
+  { speaker: "Eleni", text: "J'ai eu la chance de rencontrer beaucoup de gens. Maliha passe souvent me voir au Jardin. Nour aussi, de temps en temps." },
+  { speaker: "Max", text: "Et Nour, elle vient pour quoi ?" },
+  { speaker: "Eleni", text: "Pour être tranquille, surtout. Qu'on ne lui pose pas de questions. C'est une amie : si elle veut le silence, je lui garde une place et je la laisse. C'est tout." },
   { speaker: "Max", text: "Et ça tombe bien, pour les Tremere, qu'elle ait une amie comme vous." },
-  { speaker: "Eleni", text: "Peut-être. Mais je ne choisis pas mes amis pour ce qu'ils rapportent. Ma Sire m'a toujours encouragée à entretenir de bonnes relations, c'est vrai ; ça ne les rend pas moins chers à mes yeux.", etat: "pensive" },
-  { speaker: "Max", text: "Vous voyez, c'est justement ce qui me gêne : tout ce que vous me racontez tombe trop bien. Vous êtes exactement là où les Tremere rêveraient de vous voir, et vous le dites avec le sourire." },
+  { speaker: "Eleni", text: "Peut-être. Mais je ne choisis pas mes amis pour ce qu'ils rapportent. Ma Sire m'a appris à soigner mes relations, c'est vrai. Ça ne les rend pas moins chères à mes yeux.", etat: "pensive" },
+  { speaker: "Max", text: "Vous savez ce qui me chiffonne, avec vous ? Tout tombe toujours juste. Les bonnes personnes, les bons endroits, et vous au milieu, parfaitement à l'aise." },
   { speaker: "Narrateur", text: "Eleni rit doucement." },
   { speaker: "Eleni", text: "Sophia m'a préparée à cette conversation, je ne vais pas vous mentir. Elle m'a dit ce que vous risquiez de me demander." },
-  { speaker: "Max", text: "Donc vous avez répété vos réponses." },
-  { speaker: "Eleni", text: "J'ai réfléchi à ce que je voulais vous dire. Ça ne les rend pas moins vraies pour autant." },
-  { speaker: "Max", text: "Ou ça les rend juste plus vides de sens." },
-  { speaker: "Eleni", text: "...", etat: "pensive" },
+  { speaker: "Max", text: "Donc vous avez révisé." },
+  { speaker: "Eleni", text: "J'ai réfléchi à ce que je voulais vous dire. Ça ne le rend pas moins vrai." },
+  { speaker: "Max", text: "Non, bien sûr." },
   { speaker: "Eleni", text: "Vous ne me croirez pas, quoi que je réponde. C'est de bonne guerre." },
-  { speaker: "Narrateur", text: "Max l'observe un long moment, puis rouvre son carnet." },
-  { speaker: "Max", text: "Revenons à Gabriel. Si ce n'était pas vous, qui aurait voulu le faire arrêter ?" },
+  { speaker: "Max", text: "C'est une drôle de façon de faire de la politique." },
+  { speaker: "Eleni", text: "Je ne pensais pas parler de politique." },
+  { speaker: "Max", text: "Vous voyez ? C'est exactement pour ça que je pose les questions." },
+  { speaker: "Max", text: "Gabriel disait la même chose. Qu'il ne faisait pas de politique, lui non plus." },
+  { speaker: "Eleni", text: ". . .", etat: "pensive" },
+  { speaker: "Eleni", text: "J'Peut-être qu'on se ressemble, sur ce point.", etat: "pensive" },
+
+  { speaker: "Narrateur", text: "Max rouvre son carnet et en parcourt quelques lignes." },
+  { speaker: "Max", text: "Pour rester sur Gabriel. Si ce n'était pas vous, qui aurait voulu le faire arrêter ?" },
   { speaker: "Eleni", text: "Je ne sais pas." },
   { speaker: "Max", text: "Vraiment aucune idée ?" },
-  { speaker: "Eleni", text: "J'ai entendu plusieurs versions, comme tout le monde. Mais rien qui me permette de dire que l'une est plus vraie qu'une autre, et je ne voudrais accuser personne à tort." },
-  { speaker: "Max", text: "Toute la cour parle des Serpents. Les rumeurs sur leur présence à l'université, elles sont vraies ?" },
-  { speaker: "Eleni", text: "Je les ai entendues aussi. Mais je ne connais pas assez leurs affaires pour vous dire ce qu'ils y chercheraient." },
-  { speaker: "Max", text: "Mais vous ne démentez pas." },
-  { speaker: "Eleni", text: "C'est possible, oui. Je ne vois pas pourquoi ils seraient les seuls à ne jamais s'intéresser à ce qui se passe à l'université." },
-  { speaker: "Max", text: "Et puis il y a cette première chantry, celle dont vous me disiez qu'elle n'avait pas duré. Certains la placent justement sous l'université." },
-  { speaker: "Max", text: "Une possession Tremere que vous auriez dû abandonner sous les pieds de tout le monde, ça éveillerait bien des curiosités. Peut-être celle de Serpents qui rôdent sur le même campus." },
-  { speaker: "Narrateur", text: "Eleni fait lentement tourner le pied de son verre entre ses doigts." },
-  { speaker: "Eleni", text: "On raconte beaucoup de choses sur ce qui dormirait sous cette université. Je serais bien incapable de vous dire ce qui est vrai.", etat: "pensive" },
-  { speaker: "Eleni", text: "Et ce que les Serpents pourraient y chercher... c'est à eux qu'il faut le demander. Pas à moi." },
-  { speaker: "Max", text: "Vous voyez, ça aussi, c'est habile. Vous ne les accusez pas, mais vous laissez la porte ouverte. Juste assez pour que je regarde ailleurs que vers vous." },
-  { speaker: "Narrateur", text: "Eleni marque un bref silence." },
-  { speaker: "Eleni", text: "Vous me prêtez beaucoup de calcul, pour une jardinière." },
-  { speaker: "Max", text: "Je ne crois pas une seconde que vous ne soyez qu'une jardinière." },
-  { speaker: "Narrateur", text: "Eleni reprend son verre. Max attend un instant, mais rien ne vient." },
+  { speaker: "Max", text: "Ça m'étonne de vous. Vous auriez pourtant tout intérêt à ce que je regarde ailleurs." },
+  { speaker: "Eleni", text: "Peut-être. La Fondation m'a fait la même remarque, que ce serait plus simple pour tous le monde." },
+  { speaker: "Eleni", text: "Mais je ne vais pas désigner quelqu'un juste pour vous détourner la ville de moi." },
+  { speaker: "Eleni", text: "J'ai entendu plusieurs versions, comme tout le monde. Mais rien d'assez solide pour pointer quelqu'un, et je ne voudrais accuser personne à tort." },
+  { speaker: "Max", text: "La cour parle de Setite, pourtant." },
+  { speaker: "Max", text: "Vos Serpents, votre vieille chantry, Gabriel... Vous voyez bien que tout me ramène au même endroit." },
+  { speaker: "Eleni", text: "Je le vois. Mais ce n'est pas moi qui vous y conduis." },
   { speaker: "Max", text: "Et vous n'avez rien remarqué de particulier, là-bas ?" },
   { speaker: "Eleni", text: "Rien que je puisse vous rapporter avec certitude." },
-  { speaker: "Narrateur", text: "Max note quelques mots, longuement, avant de refermer son carnet." },
+  { speaker: "Eleni", text: "Je sais qu'il s'est passé des choses, là-bas. Seulement je n'étais pas dans la pièce, et je ne raconte pas ce que je n'ai pas vu." },
+  { speaker: "Max", text: "Et vous ne me dites rien de plus ?" },
+  { speaker: "Eleni", text: "Aha, je pensais que vous auriez trouvé plus que moi, je dois l'avouer." },
+  { speaker: "Max", text: "Vous me prenez de court, j'ai bien trouvé des choses." },
+  { speaker: "Max", text: "Cependant, rien que je puisse partager pour l'instant, cela ruinerait la surprise d'une prochaine émission." },
+  { speaker: "Narrateur", text: "Eleni hausse un sourcil, un nuage d'inquiétude passant dans ses yeux." },
+  { speaker: "Eleni", text: "Nous voila donc dans la meme situation." },
+  { speaker: "Max", text: "Il est vrai, et j'ai déjà pris beaucoup de votre temps." },
   { speaker: "Max", text: "Je crois que j'ai de quoi vous laisser tranquille pour ce soir." },
   { speaker: "Eleni", text: "Vous ne me dérangez pas. Et vous devriez passer au Jardin, un de ces jours : Maliha m'a dit que vous lui manquiez." },
-  { speaker: "Max", text: "Habile, encore. Vous finissez sur quelque chose que je ne peux pas refuser." },
+  { speaker: "Max", text: "Vous finissez sur une invitation que je ne peux pas vraiment refuser." },
   { speaker: "Narrateur", text: "Eleni sourit." },
   { speaker: "Eleni", text: "Ou alors je le pense vraiment. Les deux sont possibles.", etat: "pensive" },
   { speaker: "Max", text: "C'est bien ce qui m'ennuie, avec vous." },
   { speaker: "Eleni", text: "Les serres valent le détour, même en hiver. Et je pourrais vous montrer le palais d'hiver, avec Kejal." },
   { speaker: "Max", text: "Je vous prendrai au mot." },
   { speaker: "Eleni", text: "J'espère bien !" },
-  { speaker: "Narrateur", text: "Eleni glisse une fleur entre celles de Max, puis retourne auprès des invités, déjà happée par une conversation sur les fleurs." },
-  { speaker: "Narrateur", text: "Max la regarde faire un instant." },
+  { speaker: "Narrateur", text: "Eleni passe rapidement devant Max, puis retourne auprès des invités, déjà happée par une conversation sur les fleurs." },
+  { speaker: "Narrateur", text: "Max la regarde faire un instant, avant de reprendre." },
+
   { speaker: "Max", text: "C'est maintenant la fin de notre émission.", etat: "camera" },
   { speaker: "Max", text: "Merci beaucoup de nous avoir écoutés, chers auditeurs et bien-aimé public.", etat: "camera" },
   { speaker: "Max", text: "Nous nous retrouverons d'ici peu. Prenez soin de vous en attendant.", etat: "camera" },
@@ -183,7 +199,6 @@ const CONVERSATION = [
   { speaker: "Max", text: "Encore merci pour votre présence, et que votre nuit soit belle.", etat: "camera" },
 ];
 
-/* Quel sprite pour quel locuteur */
 const ROLE_BY_SPEAKER = { Eleni: "eleni", Max: "max" };
 const SPRITE_EL = {
   eleni: document.getElementById("sprite-eleni"),
@@ -213,16 +228,11 @@ let rafId = null;
 
 const ETATS_VALIDES = ["neutre", "parle", "pensive", "camera"];
 
-/* Poses alternatives par rôle. Quand un personnage enchaîne les répliques
-   (parle) ou reste à écouter (neutre) sur plusieurs lignes d'affilée, on
-   fait tourner ces listes pour éviter de rejouer le même geste à chaque
-   clic (le va-et-vient de la main de Max, par ex.). Un seul élément = pose
-   figée. L'alternance se réinitialise à chaque ligne de narration. */
 const TALK_POSES = { max: ["parle", "parle2"], eleni: ["parle"] };
 const IDLE_POSES = { max: ["neutre", "neutre2"], eleni: ["neutre"] };
 
 function spriteSrc(role, state) {
-  return "img/lygos/" + role + "-" + state + ".png";
+  return "/img/lygos/" + role + "-" + state + ".png";
 }
 
 function setSprite(role, state) {
@@ -232,8 +242,6 @@ function setSprite(role, state) {
   if (img.getAttribute("src") !== next) img.setAttribute("src", next);
 }
 
-/* Début du bloc de dialogue courant : on remonte jusqu'à la dernière
-   narration (exclue) ou le début de la scène. */
 function blockStart(i) {
   let j = i;
   while (j > 0 && ROLE_BY_SPEAKER[CONVERSATION[j - 1].speaker]) j--;
@@ -254,11 +262,6 @@ function pickTalkPose(role, i) {
   return poses[count % poses.length];
 }
 
-/* Pose de l'auditeur à l'indice i : la pose ne change QUE d'un tour de
-   parole à l'autre, jamais entre deux répliques du même locuteur. Ainsi,
-   quand Eleni enchaîne plusieurs phrases, Max garde la même pose. On fait
-   donc tourner IDLE_POSES selon le nombre de changements de locuteur depuis
-   le début du bloc. */
 function pickIdlePose(role, i) {
   const poses = IDLE_POSES[role] || ["neutre"];
   if (poses.length < 2) return poses[0];
@@ -291,8 +294,6 @@ function updateStage(line) {
   boxEl.classList.remove("narration");
   const other = role === "eleni" ? "max" : "eleni";
 
-  // Locuteur : "etat" forcé de la ligne (pensive...) sinon pose de parole
-  // en alternance. Auditeur : pose d'écoute en alternance.
   const etat = ETATS_VALIDES.includes(line.etat) ? line.etat : pickTalkPose(role, index);
   setSprite(role, etat);
   setSprite(other, pickIdlePose(other, index));
@@ -314,8 +315,6 @@ function typeText(text) {
 
   function step(ts) {
     if (start === null) start = ts;
-    // Nombre de caractères attendus selon le temps réellement écoulé :
-    // reste régulier même si une frame est sautée (pas de à-coups).
     let n = Math.floor((ts - start) / TYPE_SPEED);
     if (n > total) n = total;
     if (n !== shown) {
@@ -334,9 +333,6 @@ function typeText(text) {
 
 function showLine() {
   const line = CONVERSATION[index];
-  // La pièce reste dans le noir pendant l'intro de narration. Dès qu'un
-  // personnage prend la parole (Max qui commence sa présentation), on
-  // révèle la scène et on lance la musique d'intro, en même temps.
   if (!revealed && ROLE_BY_SPEAKER[line.speaker]) reveal();
   speakerEl.textContent = ROLE_BY_SPEAKER[line.speaker] ? line.speaker : "";
   updateStage(line);
@@ -364,13 +360,11 @@ function advance() {
     index++;
     showLine();
   } else {
-    // Fin : plus rien à avancer, on ferme sur un fondu au noir.
     continueEl.classList.add("hidden");
     endScene();
   }
 }
 
-/* Fin de l'émission : fondu au noir et extinction du son. */
 let ended = false;
 function endScene() {
   if (ended) return;
@@ -389,7 +383,6 @@ document.addEventListener("keydown", (e) => {
   }
 });
 
-/* --- Démarrage, musique, et petit habillage --- */
 const startScreen = document.getElementById("start-screen");
 const charactersEl = document.getElementById("characters");
 const roomEl = document.getElementById("room");
@@ -419,7 +412,6 @@ function fadeAudio(aud, target, stepMs) {
   }, stepMs);
 }
 
-/* Lance le BED en boucle (après la fin de la musique d'intro). */
 function startBed() {
   if (!bedMusic) return;
   bedMusic.volume = 0;
@@ -427,9 +419,6 @@ function startBed() {
   bedMusic.play().then(() => fadeAudio(bedMusic, BED_VOL)).catch(() => {});
 }
 
-/* Révélation de la scène : au moment où Max commence à présenter, les
-   sprites apparaissent, la pièce s'allume et la musique d'intro démarre,
-   le tout en même temps. À la fin de l'intro, on enchaîne sur le BED. */
 function reveal() {
   if (revealed) return;
   revealed = true;
@@ -451,8 +440,6 @@ function startScene() {
   if (started) return;
   started = true;
 
-  // Pendant toute l'intro de narration, la pièce reste dans le noir et
-  // silencieuse. Pas de musique ici : elle démarre à la révélation.
   startScreen.classList.add("hidden");
   roomEl.classList.add("intro");
 
