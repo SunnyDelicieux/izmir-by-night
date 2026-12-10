@@ -157,7 +157,7 @@ const CONVERSATION = [
   { speaker: "Max", text: "Vous voyez ? C'est exactement pour ça que je pose les questions." },
   { speaker: "Max", text: "Gabriel disait la même chose. Qu'il ne faisait pas de politique, lui non plus." },
   { speaker: "Eleni", text: ". . .", etat: "pensive" },
-  { speaker: "Eleni", text: "J'Peut-être qu'on se ressemble, sur ce point.", etat: "pensive" },
+  { speaker: "Eleni", text: "Peut-être qu'on se ressemble, sur ce point.", etat: "pensive" },
 
   { speaker: "Narrateur", text: "Max rouvre son carnet et en parcourt quelques lignes." },
   { speaker: "Max", text: "Pour rester sur Gabriel. Si ce n'était pas vous, qui aurait voulu le faire arrêter ?" },
