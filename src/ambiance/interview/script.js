@@ -172,7 +172,7 @@ const CONVERSATION = [
   { speaker: "Eleni", text: "Je le vois. Mais ce n'est pas moi qui vous y conduis." },
   { speaker: "Max", text: "Et vous n'avez rien remarqué de particulier, là-bas ?" },
   { speaker: "Eleni", text: "Rien que je puisse vous rapporter avec certitude." },
-  { speaker: "Eleni", text: "Je sais qu'il s'est passé des choses, là-bas. Seulement je n'étais pas dans la pièce, et je ne raconte pas ce que je n'ai pas vu." },
+  { speaker: "Eleni", text: "Je sais qu'il s'est passé des choses, là-bas. Seulement . . ." , etat: "pensive" },
   { speaker: "Max", text: "Et vous ne me dites rien de plus ?" },
   { speaker: "Eleni", text: "Aha, je pensais que vous auriez trouvé plus que moi, je dois l'avouer." },
   { speaker: "Max", text: "Vous me prenez de court, j'ai bien trouvé des choses." },
