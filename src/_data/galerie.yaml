@@ -1,4 +1,19 @@
-
+- src: sunn/emotelouiza.webp
+  alt: Emote de louiza.  
+  tags: [sunny, emote, louiza, ventrue]
+  desc: Emote louiza.
+- src: sunn/emoteatratinus.webp
+  alt: Emote de atratinus bonk.  
+  tags: [sunny, emote, atratinus, ventrue]
+  desc: Emote atratinus.
+- src: sunn/emoteosphia.webp
+  alt: Emote de sophié éxaspérée.  
+  tags: [sunny, emote, sophia, tremere]
+  desc: Emote sophia.
+- src: autriche/diplomatie.webp
+  alt: Enluminure de Autriche représentant Kaadir, Sophia et Eleni.  
+  tags: [autriche, canon, tremere, toreador, nosferatu, ventrue, brujah, kaadir, tarik, enry, sophia, louiza, nebetta, eleni, maliha, nafissa]
+  desc: Les voies de la Diplomatie.
 - type: comic
   title: Interview
   alt: Max interview
