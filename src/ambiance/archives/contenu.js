@@ -221,8 +221,8 @@ const CLASSEURS = [
             nom: "Chère Alexia",
             pdf: "alexia.pdf",
           },
-
-      },   
+                  ],
+                },
     ],    
   },       
 ];
