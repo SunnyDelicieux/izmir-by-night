@@ -8,14 +8,14 @@
   desc: Echange de faveurs.
 - type: comic
   title: Pride
-  alt: Pride.
-  tags: [sunny, noncanon, tremere, ismini]
+  alt: pride
+  tags: [canon, tremere, ismini]
   desc: La perte de soi.
   pages:
-- src: sunn/Isminifinal.webp
+    - src: sunn/Isminifinal.webp
       alt: Ismini
       desc: La perte de soi.
-- src: sunn/isminiicon.webp
+    - src: sunn/isminiicon.webp
       alt: Ismini icon
       desc: Close up face.
 - src: sunn/hand.webp
