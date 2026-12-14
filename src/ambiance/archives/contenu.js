@@ -222,9 +222,9 @@ const CLASSEURS = [
             pdf: "alexia.pdf",
           },
 
-        ],
-      },
-  },
+      },   
+    ],    
+  },       
 ];
 
 const CHEMISES_VIERGES = {
