@@ -18,6 +18,10 @@
 - src: sunn/isminiicon.webp
       alt: Ismini icon
       desc: Close up face.
+- src: sunn/hand.webp
+  alt: main de setite.  
+  tags: [sunny, canon, setite]
+  desc: Sans contexte.
 - src: sunn/emotelouiza.webp
   alt: Emote de louiza.  
   tags: [sunny, emote, louiza, ventrue]
