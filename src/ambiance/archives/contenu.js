@@ -222,8 +222,8 @@ const CLASSEURS = [
             pdf: "alexia.pdf",
           },
 
-        ] },
-    ],
+        ],
+      },
   },
 ];
 
