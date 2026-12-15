@@ -1,3 +1,19 @@
+- src: autriche/tempete.webp
+  alt: Au coeur de la tempète.  
+  tags: [autriche, setite]
+  desc: Au coeur de la tempète.
+- src: sunn/babaijat.webp
+  alt: Baba ishak Ajit atif.  
+  tags: [sunny, canon, ventrue, toreador, ajit, baba]
+  desc: Baba ishak et Ajit atif.
+- src: sunn/9.webp
+  alt: Noel.  
+  tags: [sunny, canon, tremere, dimitrios, ismini, mariko]
+  desc: Christmas! Just a week away! Can you believe it ?.
+- src: sunn/image.webp
+  alt: Incompréhension.  
+  tags: [sunny, canon, ventrue, brujah, tremere, zaya, enry, kaadir, esen]
+  desc: problème de communications.
 - src: sunn/alone.webp
   alt: Alone.  
   tags: [sunny, canon, ventrue, raffi]
