@@ -1,3 +1,46 @@
+- src: autriche/prophete.png
+  alt:  Prophètes
+  tags: [autriche, canon, toreador, calliope]
+- src: autriche/lettres.png
+  alt:  Calliope Doukakis sauvant héroïquement les lettres de Zaya Borte durant l'incendie de Smyrne
+  tags: [autriche, canon, toreador, calliope]
+- src: autriche/graal.png
+  alt:  Le très prestigieux, humble et grandiose Primogène du Clan Ventrue Kerem Arslan, accompagné de sa goule, trouvant par le plus grand des hasards le Saint-Graal dans les souterrains de Smyrne, pour l'amener au Musée Ventrue.
+  tags: [autriche, noncanon, ventrue, kerem]
+- src: sunnyy/eh.png
+  alt: Eh 
+  tags: [sunny, emote, ventrue, zaya]
+- src: sunnyy/anothersky.png
+  alt: Sothis la grande, maîtresse de l'eau et symbole de renouveau 
+  tags: [sunny, canon, nosferatu, nebetta]
+- src: autriche/whimsy.png
+  alt: Ismini et le Gnome 
+  tags: [autriche, noncanon, tremere, ismini]
+- src: sunnyy/envy.png
+  alt: L'envie de jii-woo.  
+  tags: [sunny, canon, ventrue, jiiwoo]
+- src: sunnyy/toast.png
+  alt: toast.  
+  tags: [sunny, canon, enry, brujah, noferatu, telephone]
+- src: yolnir/zacked.png
+  alt: zacked.  
+  tags: [sunny, emote, tremere, zacharias]
+- src: yolnir/fixhim.png
+  alt: fix him.  
+  tags: [yolnir, tremere, brujah, tarik, baran, noncanon]
+- src: yolnir/inga_nue.png
+  alt: Inga nue.  
+  tags: [spice, yolnir, inga, nosferatu]
+- src: sunnyy/erinyes.png
+  alt: Erinyes.  
+  tags: [sunny, setite]
+- src: autriche/1204.png
+  alt: Nosferatu 1204.  
+  tags: [autriche, nosferatu, atam]
+- src: autriche/fantome.png
+  alt: Les Fantômes d'Enri (Sélim & Bardas).  
+  tags: [autriche, brujah, enry]
+  desc: Au coeur de la tempète.
 - src: autriche/tempete.webp
   alt: Au coeur de la tempète.  
   tags: [autriche, setite]
