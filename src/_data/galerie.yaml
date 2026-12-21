@@ -1,6 +1,6 @@
 - src: autriche/prophete.png
   alt:  Prophètes
-  tags: [autriche, canon, toreador, calliope]
+  tags: [autriche, canon, malkavian, meryem]
 - src: autriche/lettres.png
   alt:  Calliope Doukakis sauvant héroïquement les lettres de Zaya Borte durant l'incendie de Smyrne
   tags: [autriche, canon, toreador, calliope]
@@ -22,7 +22,7 @@
 - src: sunnyy/toast.png
   alt: toast.  
   tags: [sunny, canon, enry, brujah, noferatu, telephone]
-- src: yolnir/zacked.png
+- src: sunnyy/zacked.png
   alt: zacked.  
   tags: [sunny, emote, tremere, zacharias]
 - src: yolnir/fixhim.png
