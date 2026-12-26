@@ -207,9 +207,24 @@ const CLASSEURS = [
           },
         ],
       },
-      { etiquette: "À trier", dossiers: [] },
-    ],
-  },
+      { etiquette: "Secret", 
+        dossiers: [
+
+          {
+            chemise: "vierge-peche.webp",
+            nom: "Là ou rampe le serpent",
+            pdf: "rampe_serpent.pdf",
+          },
+
+                    {
+            chemise: "vierge-rose-gauche.webp",
+            nom: "Chère Alexia",
+            pdf: "alexia.pdf",
+          },
+                  ],
+                },
+    ],    
+  },       
 ];
 
 const CHEMISES_VIERGES = {

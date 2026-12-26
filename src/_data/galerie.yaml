@@ -1,4 +1,103 @@
+- src: autriche/tempete.webp
+  alt: Au coeur de la tempète.  
+  tags: [autriche, setite]
+  desc: Au coeur de la tempète.
+- src: sunn/babaijat.webp
+  alt: Baba ishak Ajit atif.  
+  tags: [sunny, canon, ventrue, toreador, ajit, babaishak]
+  desc: Baba ishak et Ajit atif.
+- src: sunn/9.webp
+  alt: Noel.  
+  tags: [sunny, canon, tremere, dimitrios, ismini, mariko]
+  desc: Christmas! Just a week away! Can you believe it ?.
+- src: sunn/group.webp
+  alt: Incompréhension.  
+  tags: [sunny, canon, ventrue, brujah, tremere, zaya, enry, kaadir, esen]
+  desc: problème de communications.
+- src: sunn/alone.webp
+  alt: Alone.  
+  tags: [sunny, canon, ventrue, raffi]
+  desc: Seul.
+- src: sunn/sketchaylin.webp
+  alt: Politik.  
+  tags: [sunny, canon, tremere, brujah, toreador, aylin, enry, esen, kaadir, tarik]
+  desc: Echange de faveurs.
+- type: comic
+  title: Pride
+  alt: pride
+  tags: [canon, tremere, ismini]
+  desc: La perte de soi.
+  pages:
+    - src: sunn/Isminifinal.webp
+      alt: Ismini
+      desc: La perte de soi.
+    - src: sunn/isminiicon.webp
+      alt: Ismini icon
+      desc: Close up face.
+- src: sunn/hand.webp
+  alt: main de setite.  
+  tags: [sunny, canon, setite]
+  desc: Sans contexte.
+- src: sunn/emotelouiza.webp
+  alt: Emote de louiza.  
+  tags: [sunny, emote, louiza, ventrue]
+  desc: Emote louiza.
+- src: sunn/emoteatratinus.webp
+  alt: Emote de atratinus bonk.  
+  tags: [sunny, emote, atratinus, ventrue]
+  desc: Emote atratinus.
+- src: sunn/sophiaemote.webp
+  alt: Emote de sophié éxaspérée.  
+  tags: [sunny, emote, sophia, tremere]
+  desc: Emote sophia.
+- src: autriche/diplomatie.webp
+  alt: Enluminure de Autriche représentant Kaadir, Sophia et Eleni.  
+  tags: [autriche, canon, tremere, toreador, nosferatu, ventrue, brujah, kaadir, tarik, enry, sophia, louiza, nebetta, eleni, maliha, nafissa]
+  desc: Les voies de la Diplomatie.
+- type: comic
+  title: Interview
+  alt: Max interview
+  tags: [canon, toreador, max]
+  desc: Max interview.
+  pages:
+    - src: sunn/max1.webp
+      alt: Max base pose
+      desc: Max base pose.
+    - src: sunn/max2.webp
+      alt: Max talking
+      desc: Max talking.
+- type: comic
+  title: Interview
+  alt: Eleni interview
+  tags: [canon, tremere, eleni]
+  desc: Eleni interview.
+  pages:
+    - src: sunn/eleni3.webp
+      alt: Eleni base pose
+      desc: Eleni base pose.
+    - src: sunn/eleni1.webp
+      alt: Eleni talking
+      desc: Eleni talking.
+    - src: sunn/eleni2.webp
+      alt: Eleni thinking
+      desc: Eleni thinking.
 
+- src: autriche/etoile.webp
+  alt: Venez comme vous etes
+  tags: [autriche, canon, toreador, tremere, eleni, max]
+  desc: Venez comme vous etes.
+- src: autriche/ventre.webp
+  alt: Ventre de la bete immonde
+  tags: [autriche, canon, sabbat]
+  desc: Ventre de la bete immonde.
+- src: autriche/harpies.webp
+  alt: Meme les harpies doivent apprendre à voler
+  tags: [autriche, canon, nosferatu, tremere, ventrue, sophia, louiza, nebetta]
+  desc: Meme les harpies doivent apprendre à voler.
+- src: autriche/serpent.webp
+  alt: Dans la gueule du serpent
+  tags: [autriche, canon, setite, kushi, alkis]
+  desc: Dans la gueule du serpent.
 - src: sunn/ghouled.webp
   alt: Ghouled
   tags: [sunny, canon, ventrue, tremere, brujah, mariko, aaron, dimitri]
