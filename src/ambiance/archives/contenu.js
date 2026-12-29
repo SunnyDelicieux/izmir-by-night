@@ -36,6 +36,11 @@ const CLASSEURS = [
             nom: "Dis-mois, Dis-moi",
             pdf: "Dis-moidis-moi.pdf",
           },
+       {
+            chemise: "vierge-peche.webp",
+            nom: "Jardin d'Amour",
+            pdf: "jardin_amour.pdf",
+          },
         ],
       },
       {
@@ -63,6 +68,11 @@ const CLASSEURS = [
             chemise: "vierge-peche.webp",
             nom: "Atratinus l'Inconnu",
             pdf: "atratinus.pdf",
+          },
+                {
+            chemise: "vierge-bleue.webp",
+            nom: "Le roi qui ne fut pas",
+            pdf: "roi_pas.pdf",
           },
         ],
       },
@@ -170,6 +180,11 @@ const CLASSEURS = [
             nom: "Baba Ishak",
             pdf: "Vengez-nous.pdf",
           },
+        {
+            chemise: "vierge-peche.webp",
+            nom: "Goules Baba",
+            pdf: "goules_baba.pdf",
+          },
             {
             chemise: "vierge-rose.webp",
             nom: "Journal d'Andronis Laskaris",
@@ -184,6 +199,31 @@ const CLASSEURS = [
             chemise: "vierge-bleue.webp",
             nom: "Si peu de mots",
             pdf: "si_peu_de_mots.pdf",
+          },
+          {
+            chemise: "vierge-rose-gauche.webp",
+            nom: "Ballade Ventrue",
+            pdf: "ballade_ventrue.pdf",
+          },
+           {
+            chemise: "vierge-peche.webp",
+            nom: "Chasse d'Artemis",
+            pdf: "ballade_ventrue.pdf",
+          },
+           {
+            chemise: "vierge-bleue.webp",
+            nom: "Peri Genesis lettre",
+            pdf: "perigenesis.pdf",
+          },
+                   {
+            chemise: "vierge-rose-gauche.webp",
+            nom: "Peri Genesis lettre 2",
+            pdf: "perigenesis2.pdf",
+          },
+                   {
+            chemise: "vierge-peche.webp",
+            nom: "Peri Genesis lettre 3",
+            pdf: "perigenesis3.pdf",
           },
         ],
       },
@@ -204,6 +244,11 @@ const CLASSEURS = [
             chemise: "vierge-peche.webp",
             nom: "Célébrations Brujah",
             pdf: "inan.pdf",
+          },
+              {
+            chemise: "vierge-peche.webp",
+            nom: "De Melankomas à Mithridate",
+            pdf: "melankomas.pdf",
           },
         ],
       },
