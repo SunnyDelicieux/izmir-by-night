@@ -2,46 +2,34 @@
   alt:  feu_malefique
   desc: feu_malefique
   tags: [sunny, canon, lasombra, idia]
-
-
 - src: sunnyy/out_of_frenzy.png
   alt:  Out of frenzy
   desc: Out of frenzy
   tags: [sunny, canon, brujah, baran, enry]
-
 - src: sunnyy/ami.png
   alt:  Main tendue
   desc: Main tendue
   tags: [sunny, canon, nosferatu, tremere, esen, atam]
-
 - src: sunnyy/image.png
   alt:  Emote lot
   desc: Emote lot
   tags: [sunny, emote, alita, pretre, cem, calliope, raffi, babaishak, dimitrios, tremere, ventrue]
-
-
 - src: sunnyy/wrath.png
   alt:  Is it still your responsibility if you killed with the sword of someone else ?
   desc: Is it still your responsibility if you killed with the sword of someone else ?
   tags: [sunny, ventrue, canon, zaya]
-
 - src: commi/image.png
   alt:  Sketch portrait enry
   desc: Sketch portrait enry
   tags: [commi, brujah, enry, canon]
-
-
 - src: commi/SunnyD_final.png
   alt:  Portrait Enry
   desc: Portrait Enry
   tags: [commi, brujah, enry, canon]
-
-
 - src: commi/proud.png
   alt:  Proud emote
   desc: Proud emote
   tags: [sunny, emote, ventrue, hadla]
-
 - type: comic
   title: Mariko character
   alt: Mariko character
@@ -54,18 +42,14 @@
     - src: commi/marikosheet.png
       alt: Mariko sheet by parmesancheese
       desc: Mariko sheet by parmesancheese.
-
 - src: sunnyy/iconenry.png
   alt:  IconEnry
   desc: Icon Enry
   tags: [sunny, brujah, enry, canon]
-
 - src: sunnyy/devour.png
   alt:  Devour
   desc: Devour
   tags: [sunny, toreador, canon, aylin]
-
-
 - src: sunnyy/work.png
   alt:  Chain of my mind
   desc: Chain of my mind
@@ -84,7 +68,7 @@
   desc: Calliope Doukakis sauvant héroïquement les lettres de Zaya Borte durant l'incendie de Smyrne
 - src: autriche/graal.png
   alt:  Le très prestigieux, humble et grandiose Primogène du Clan Ventrue Kerem Arslan, accompagné de sa goule, trouvant par le plus grand des hasards le Saint-Graal dans les souterrains de Smyrne, pour l'amener au Musée Ventrue.
-  tags: [autriche, noncanon, ventrue, kerem]
+  tags: [autriche, noncanon, ventrue, arslan]
   desc: Le très prestigieux, humble et grandiose Primogène du Clan Ventrue Kerem Arslan, accompagné de sa goule, trouvant par le plus grand des hasards le Saint-Graal dans les souterrains de Smyrne, pour l'amener au Musée Ventrue.
 - src: sunnyy/eh.png
   alt: Eh 
