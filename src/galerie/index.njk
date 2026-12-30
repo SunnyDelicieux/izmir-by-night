@@ -28,8 +28,8 @@ css: [/css/izmir.css, /galerie/galerie.css]
         <div class="now">
             <div class="title">— auteur —</div>
             <div class="filter-group">
-            {%- for tag, texte in galerie_filtres.auteurs %}
-                <button class="tag-btn" data-tag="{{ tag }}">{{ texte }}</button>
+            {%- for tag, auteur in galerie_filtres.auteurs %}
+                <button class="tag-btn" data-tag="{{ tag }}">{{ auteur.texte if auteur.texte else auteur }}</button>
             {%- endfor %}
             </div>
         </div>
@@ -68,5 +68,5 @@ css: [/css/izmir.css, /galerie/galerie.css]
     </div>
 </div>
 
-<script>window.GALERIE = { dessins: {{ galerie | json | safe }}, clans: {{ galerie_filtres.clans | json | safe }} };</script>
+<script>window.GALERIE = { dessins: {{ galerie | json | safe }}, clans: {{ galerie_filtres.clans | json | safe }}, auteurs: {{ galerie_filtres.auteurs | json | safe }} };</script>
 <script src="/galerie/galerie.js"></script>

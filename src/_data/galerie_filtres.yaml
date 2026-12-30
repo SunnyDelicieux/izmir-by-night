@@ -1,7 +1,3 @@
-# Les boutons de filtre de la galerie (/galerie/).
-# À gauche le tag (le mot à mettre dans « tags » d'un dessin), à droite le texte du bouton.
-# Pour chaque clan, « persos » donne les boutons qui apparaissent quand on clique sur le clan.
-
 themes:
   official: Officiel
   canon: Canon
@@ -90,7 +86,7 @@ auteurs:
   vincent: Vincent
   deneb: Deneb
   commission:
-    texte: Commission
+    texte: Commi
     persos:
       parmesancheese: parmesancheese
       crownedinmarigolds: crownedinmarigolds

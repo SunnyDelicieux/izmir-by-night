@@ -479,6 +479,7 @@
   tags: [commission, parmesancheese, canon, ventrue, zaya]
   desc: Zaya commission de parmesancheese.
   pages:
+    - src: commi/zayaicon.png
     - src: commi/zayaposter.png
     - src: commi/zaya.png
 - src: sunn/soteria.png
@@ -1858,4 +1859,8 @@
 - src: /img/wiki/tremere/tarik.png
   alt: Tarik
   tags: [commission, tremere, canon, tarik, crownedinmarigolds]
+  desc: Art de @crownedinmarigolds.
+- src: commi/nafissa.png
+  alt: Nafissa
+  tags: [commission, toreador, canon, nafissa, crownedinmarigolds]
   desc: Art de @crownedinmarigolds.

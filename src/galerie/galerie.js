@@ -87,8 +87,12 @@ function renderGallery() {
 // ===== PERSOS PAR CLAN =====
 // { brujah: [["baran", "Baran"], …], … }, à partir de galerie_filtres.yaml
 
+const groupes = { ...window.GALERIE.clans, ...(window.GALERIE.auteurs || {}) };
+
 const characters = Object.fromEntries(
-  Object.entries(window.GALERIE.clans).map(([clan, infos]) => [clan, Object.entries(infos.persos || {})])
+  Object.entries(groupes)
+    .filter(([, infos]) => infos && infos.persos)
+    .map(([groupe, infos]) => [groupe, Object.entries(infos.persos)])
 );
 
 // ===== FILTRES =====
@@ -121,7 +125,7 @@ function showCharacters(clan) {
 
       btn.classList.add("active");
 
-      currentTag = tag;
+      currentTag = clean(tag);
       currentPage = 1;
 
       renderGallery();
