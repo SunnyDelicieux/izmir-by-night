@@ -89,6 +89,13 @@ auteurs:
   shiva: Shiva
   vincent: Vincent
   deneb: Deneb
+  commission:
+    texte: Commission
+    persos:
+      parmesancheese: parmesancheese
+      crownedinmarigolds: crownedinmarigolds
+      Xylaria: Xylaria
+      Jstmura: jstmura
 
 # Les onglets de la galerie sur les fiches des personnages, dans l'ordre d'affichage.
 # Un dessin va dans le premier onglet dont il porte un des tags ;
