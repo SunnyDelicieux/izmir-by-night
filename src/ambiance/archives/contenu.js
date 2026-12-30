@@ -208,7 +208,7 @@ const CLASSEURS = [
            {
             chemise: "vierge-peche.webp",
             nom: "Chasse d'Artemis",
-            pdf: "ballade_ventrue.pdf",
+            pdf: "chasse_artemis.pdf",
           },
            {
             chemise: "vierge-bleue.webp",
