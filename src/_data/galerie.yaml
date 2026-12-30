@@ -42,21 +42,25 @@
     - src: commi/marikosheet.png
       alt: Mariko sheet by parmesancheese
       desc: Mariko sheet by parmesancheese.
+
 - src: sunnyy/iconenry.png
   alt:  IconEnry
   desc: Icon Enry
   tags: [sunny, brujah, enry, canon]
+
 - src: sunnyy/devour.png
   alt:  Devour
   desc: Devour
   tags: [sunny, toreador, canon, aylin]
+
+
 - src: sunnyy/work.png
   alt:  Chain of my mind
   desc: Chain of my mind
   tags: [sunny, malkavian, meryem]
 - src: sunnyy/Pere_Mere_de_Smyrne.png
   alt:  Père et Mère de Smyrne
-  tags: [sunny, toreador, ventrue, noncanon, soteria, atratinus]
+  tags: [sunny, autriche, toreador, ventrue, noncanon, soteria, atratinus]
   desc: Père et Mère de Smyrne
 - src: autriche/prophete.png
   alt:  Prophètes
@@ -68,7 +72,7 @@
   desc: Calliope Doukakis sauvant héroïquement les lettres de Zaya Borte durant l'incendie de Smyrne
 - src: autriche/graal.png
   alt:  Le très prestigieux, humble et grandiose Primogène du Clan Ventrue Kerem Arslan, accompagné de sa goule, trouvant par le plus grand des hasards le Saint-Graal dans les souterrains de Smyrne, pour l'amener au Musée Ventrue.
-  tags: [autriche, noncanon, ventrue, arslan]
+  tags: [autriche, noncanon, ventrue, kerem]
   desc: Le très prestigieux, humble et grandiose Primogène du Clan Ventrue Kerem Arslan, accompagné de sa goule, trouvant par le plus grand des hasards le Saint-Graal dans les souterrains de Smyrne, pour l'amener au Musée Ventrue.
 - src: sunnyy/eh.png
   alt: Eh 
